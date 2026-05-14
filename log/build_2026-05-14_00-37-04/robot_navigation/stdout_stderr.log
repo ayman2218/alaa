@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing robot_navigation.egg-info/PKG-INFO
+writing dependency_links to robot_navigation.egg-info/dependency_links.txt
+writing entry points to robot_navigation.egg-info/entry_points.txt
+writing requirements to robot_navigation.egg-info/requires.txt
+writing top-level names to robot_navigation.egg-info/top_level.txt
+reading manifest file 'robot_navigation.egg-info/SOURCES.txt'
+writing manifest file 'robot_navigation.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages/robot-navigation.egg-link (link to .)
+
+Installed /home/ayman/robot_full_project_ws/build/robot_navigation
+running symlink_data
+creating /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/launch
+symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/launch/robot_full_system.launch.py -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/launch
+creating /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/config
+symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/config/amcl_params.yaml -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/config
+symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/config/nav2_params.yaml -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/config
+creating /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/rviz
+symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/rviz/nav2_default_view.rviz -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/rviz

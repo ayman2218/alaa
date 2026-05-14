@@ -1,0 +1,15 @@
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/ament_index/resource_index/package_run_dependencies/robot_simulation
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/ament_index/resource_index/parent_prefix_path/robot_simulation
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.sh
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.dsv
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/path.sh
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/path.dsv
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.bash
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.sh
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.zsh
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.dsv
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.dsv
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/ament_index/resource_index/packages/robot_simulation
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig.cmake
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig-version.cmake
+/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.xml

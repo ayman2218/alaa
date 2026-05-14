@@ -1,0 +1,16 @@
+[1.704s] Invoking command in '/home/ayman/robot_full_project_ws/build/robot_common': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_common/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_common/build --no-deps symlink_data
+[2.414s] running develop
+[2.754s] running egg_info
+[2.755s] writing robot_common.egg-info/PKG-INFO
+[2.759s] writing dependency_links to robot_common.egg-info/dependency_links.txt
+[2.760s] writing entry points to robot_common.egg-info/entry_points.txt
+[2.764s] writing requirements to robot_common.egg-info/requires.txt
+[2.766s] writing top-level names to robot_common.egg-info/top_level.txt
+[2.772s] reading manifest file 'robot_common.egg-info/SOURCES.txt'
+[2.812s] writing manifest file 'robot_common.egg-info/SOURCES.txt'
+[2.812s] running build_ext
+[2.812s] Creating /home/ayman/robot_full_project_ws/install/robot_common/lib/python3.10/site-packages/robot-common.egg-link (link to .)
+[2.818s] 
+[2.818s] Installed /home/ayman/robot_full_project_ws/build/robot_common
+[2.821s] running symlink_data
+[2.888s] Invoked command in '/home/ayman/robot_full_project_ws/build/robot_common' returned '0': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_common/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_common/build --no-deps symlink_data

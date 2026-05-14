@@ -1,0 +1,1 @@
+/home/ayman/robot_full_project_ws/build/robot_simulation/ament_cmake_environment_hooks/local_setup.bash

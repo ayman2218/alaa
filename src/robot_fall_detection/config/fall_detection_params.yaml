@@ -1,0 +1,27 @@
+fall_detector:
+  ros__parameters:
+    model_type: "st_gcn"
+    model_path: "/home/ayman/robot_full_project_ws/models/fall_detection_model.pt"
+    camera_topic: "/camera/image_raw"
+    camera_info_topic: "/camera/camera_info"
+    depth_topic: "/camera/depth/image_raw"
+    imu_topic: "/imu/data"
+    fall_detection_threshold: 0.7
+    fall_height_threshold: 0.5
+    immobility_time_threshold: 3.0
+    immobility_variance_threshold: 0.01
+    min_detection_confidence: 0.5
+    min_tracking_confidence: 0.5
+    use_segmentation: false
+    pose_smoothing: true
+    smoothing_window_size: 5
+    fps_processing: 10
+    alert_topic: "/fall_detection/alert"
+    alert_velocity_threshold: 1.5
+    alert_acceleration_threshold: 5.0
+    debug_mode: true
+    log_detections: true
+    visualization: true
+    use_imu_fusion: true
+    imu_weight: 0.3
+    pose_weight: 0.7

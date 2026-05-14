@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing robot_fall_detection.egg-info/PKG-INFO
+writing dependency_links to robot_fall_detection.egg-info/dependency_links.txt
+writing entry points to robot_fall_detection.egg-info/entry_points.txt
+writing requirements to robot_fall_detection.egg-info/requires.txt
+writing top-level names to robot_fall_detection.egg-info/top_level.txt
+reading manifest file 'robot_fall_detection.egg-info/SOURCES.txt'
+writing manifest file 'robot_fall_detection.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages/robot-fall-detection.egg-link (link to .)
+Installing fall_detector_node script to /home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/robot_fall_detection
+
+Installed /home/ayman/robot_full_project_ws/build/robot_fall_detection
+running symlink_data
+creating /home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/launch
+symbolically linking /home/ayman/robot_full_project_ws/build/robot_fall_detection/launch/fall_detection.launch.py -> /home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/launch
+creating /home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/config
+symbolically linking /home/ayman/robot_full_project_ws/build/robot_fall_detection/config/fall_detection_params.yaml -> /home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/config

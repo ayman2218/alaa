@@ -1,0 +1,17 @@
+[1.452s] Invoking command in '/home/ayman/robot_full_project_ws/build/robot_fall_detection': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_fall_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_fall_detection/build --no-deps symlink_data
+[2.052s] running develop
+[2.380s] running egg_info
+[2.380s] writing robot_fall_detection.egg-info/PKG-INFO
+[2.380s] writing dependency_links to robot_fall_detection.egg-info/dependency_links.txt
+[2.380s] writing entry points to robot_fall_detection.egg-info/entry_points.txt
+[2.380s] writing requirements to robot_fall_detection.egg-info/requires.txt
+[2.380s] writing top-level names to robot_fall_detection.egg-info/top_level.txt
+[2.382s] reading manifest file 'robot_fall_detection.egg-info/SOURCES.txt'
+[2.388s] writing manifest file 'robot_fall_detection.egg-info/SOURCES.txt'
+[2.388s] running build_ext
+[2.388s] Creating /home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages/robot-fall-detection.egg-link (link to .)
+[2.390s] Installing fall_detector_node script to /home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/robot_fall_detection
+[2.390s] 
+[2.391s] Installed /home/ayman/robot_full_project_ws/build/robot_fall_detection
+[2.391s] running symlink_data
+[2.482s] Invoked command in '/home/ayman/robot_full_project_ws/build/robot_fall_detection' returned '0': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_fall_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_fall_detection/build --no-deps symlink_data

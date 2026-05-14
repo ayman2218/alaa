@@ -1,0 +1,23 @@
+[1.485s] Invoking command in '/home/ayman/robot_full_project_ws/build/robot_navigation': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_navigation/build --no-deps symlink_data
+[2.068s] running develop
+[2.399s] running egg_info
+[2.403s] writing robot_navigation.egg-info/PKG-INFO
+[2.403s] writing dependency_links to robot_navigation.egg-info/dependency_links.txt
+[2.403s] writing entry points to robot_navigation.egg-info/entry_points.txt
+[2.403s] writing requirements to robot_navigation.egg-info/requires.txt
+[2.403s] writing top-level names to robot_navigation.egg-info/top_level.txt
+[2.410s] reading manifest file 'robot_navigation.egg-info/SOURCES.txt'
+[2.411s] writing manifest file 'robot_navigation.egg-info/SOURCES.txt'
+[2.413s] running build_ext
+[2.414s] Creating /home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages/robot-navigation.egg-link (link to .)
+[2.417s] 
+[2.417s] Installed /home/ayman/robot_full_project_ws/build/robot_navigation
+[2.417s] running symlink_data
+[2.417s] creating /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/launch
+[2.417s] symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/launch/robot_full_system.launch.py -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/launch
+[2.418s] creating /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/config
+[2.419s] symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/config/amcl_params.yaml -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/config
+[2.419s] symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/config/nav2_params.yaml -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/config
+[2.419s] creating /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/rviz
+[2.422s] symbolically linking /home/ayman/robot_full_project_ws/build/robot_navigation/rviz/nav2_default_view.rviz -> /home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/rviz
+[2.502s] Invoked command in '/home/ayman/robot_full_project_ws/build/robot_navigation' returned '0': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_navigation/build --no-deps symlink_data

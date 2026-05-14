@@ -1,0 +1,44 @@
+[0.011s] Invoking command in '/home/ayman/robot_full_project_ws/build/robot_simulation': CMAKE_PREFIX_PATH=/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/ayman/robot_full_project_ws/src/robot_simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayman/robot_full_project_ws/install/robot_simulation
+[0.200s] -- The C compiler identification is GNU 11.4.0
+[0.355s] -- The CXX compiler identification is GNU 11.4.0
+[0.381s] -- Detecting C compiler ABI info
+[0.537s] -- Detecting C compiler ABI info - done
+[0.561s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.562s] -- Detecting C compile features
+[0.565s] -- Detecting C compile features - done
+[0.577s] -- Detecting CXX compiler ABI info
+[0.762s] -- Detecting CXX compiler ABI info - done
+[0.781s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.783s] -- Detecting CXX compile features
+[0.783s] -- Detecting CXX compile features - done
+[0.788s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.198s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.371s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.431s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.616s] -- Added test 'lint_cmake' to check CMake code style
+[1.617s] -- Added test 'xmllint' to check XML markup files
+[1.620s] -- Configuring done
+[1.625s] -- Generating done
+[1.634s] -- Build files have been written to: /home/ayman/robot_full_project_ws/build/robot_simulation
+[1.640s] Invoked command in '/home/ayman/robot_full_project_ws/build/robot_simulation' returned '0': CMAKE_PREFIX_PATH=/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/ayman/robot_full_project_ws/src/robot_simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayman/robot_full_project_ws/install/robot_simulation
+[1.641s] Invoking command in '/home/ayman/robot_full_project_ws/build/robot_simulation': CMAKE_PREFIX_PATH=/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/ayman/robot_full_project_ws/build/robot_simulation -- -j1 -l1
+[1.739s] Invoked command in '/home/ayman/robot_full_project_ws/build/robot_simulation' returned '0': CMAKE_PREFIX_PATH=/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/ayman/robot_full_project_ws/build/robot_simulation -- -j1 -l1
+[1.740s] Invoking command in '/home/ayman/robot_full_project_ws/build/robot_simulation': CMAKE_PREFIX_PATH=/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/ayman/robot_full_project_ws/build/robot_simulation
+[1.759s] -- Install configuration: ""
+[1.759s] -- Execute custom install script
+[1.759s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/ament_index/resource_index/package_run_dependencies/robot_simulation
+[1.781s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/ament_index/resource_index/parent_prefix_path/robot_simulation
+[1.828s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.sh
+[1.868s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.dsv
+[1.917s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/path.sh
+[1.939s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/environment/path.dsv
+[1.960s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.bash
+[1.984s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.sh
+[2.011s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.zsh
+[2.035s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/local_setup.dsv
+[2.056s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.dsv
+[2.081s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/ament_index/resource_index/packages/robot_simulation
+[2.110s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig.cmake
+[2.132s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig-version.cmake
+[2.154s] -- Symlinking: /home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.xml
+[2.175s] Invoked command in '/home/ayman/robot_full_project_ws/build/robot_simulation' returned '0': CMAKE_PREFIX_PATH=/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/ayman/robot_full_project_ws/build/robot_simulation

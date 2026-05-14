@@ -1,0 +1,3 @@
+[console_scripts]
+fall_detector_node = robot_fall_detection.fall_detector_node:main
+

@@ -1,0 +1,364 @@
+[0.283s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.283s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=1, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7071c0939e10>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7071c0acb6d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7071c0acb6d0>>)
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.606s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ayman/robot_full_project_ws'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extensions ['ignore', 'ignore_ament_install']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extension 'ignore'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extension 'ignore_ament_install'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extensions ['colcon_pkg']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extension 'colcon_pkg'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extensions ['colcon_meta']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extension 'colcon_meta'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extensions ['ros']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_common) by extension 'ros'
+[0.625s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_common' with type 'ros.ament_python' and name 'robot_common'
+[0.625s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.625s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.625s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.626s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extension 'ignore'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extension 'ignore_ament_install'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extensions ['colcon_pkg']
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extension 'colcon_pkg'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extensions ['colcon_meta']
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extension 'colcon_meta'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extensions ['ros']
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_fall_detection) by extension 'ros'
+[0.628s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_fall_detection' with type 'ros.ament_python' and name 'robot_fall_detection'
+[0.628s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.628s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'ignore'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'ignore_ament_install'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['colcon_pkg']
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'colcon_pkg'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['colcon_meta']
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'colcon_meta'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['ros']
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'ros'
+[0.629s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_navigation' with type 'ros.ament_python' and name 'robot_navigation'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extension 'ignore'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extension 'ignore_ament_install'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extensions ['colcon_pkg']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extension 'colcon_pkg'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extensions ['colcon_meta']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extension 'colcon_meta'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extensions ['ros']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_simulation) by extension 'ros'
+[0.631s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_simulation' with type 'ros.ament_cmake' and name 'robot_simulation'
+[0.631s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.631s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.631s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.631s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.631s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.679s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.679s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.685s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/ayman/robot_full_project_ws/install
+[0.685s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/ayman/ros2_lab1/install
+[0.688s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 354 installed packages in /opt/ros/humble
+[0.689s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'cmake_target' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'robot_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.787s] DEBUG:colcon.colcon_core.verb:Building package 'robot_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayman/robot_full_project_ws/build/robot_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayman/robot_full_project_ws/install/robot_common', 'merge_install': False, 'path': '/home/ayman/robot_full_project_ws/src/robot_common', 'symlink_install': True, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayman/robot_full_project_ws/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayman/robot_full_project_ws/install/robot_description', 'merge_install': False, 'path': '/home/ayman/robot_full_project_ws/src/robot_description', 'symlink_install': True, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'cmake_target' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'cmake_clean_cache' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'cmake_clean_first' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'cmake_force_configure' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'ament_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'catkin_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_fall_detection' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'robot_fall_detection' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayman/robot_full_project_ws/build/robot_fall_detection', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayman/robot_full_project_ws/install/robot_fall_detection', 'merge_install': False, 'path': '/home/ayman/robot_full_project_ws/src/robot_fall_detection', 'symlink_install': True, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_target' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.789s] DEBUG:colcon.colcon_core.verb:Building package 'robot_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayman/robot_full_project_ws/build/robot_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayman/robot_full_project_ws/install/robot_navigation', 'merge_install': False, 'path': '/home/ayman/robot_full_project_ws/src/robot_navigation', 'symlink_install': True, 'test_result_base': None}
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'cmake_target' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'cmake_clean_first' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'cmake_force_configure' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'ament_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'robot_simulation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.789s] DEBUG:colcon.colcon_core.verb:Building package 'robot_simulation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayman/robot_full_project_ws/build/robot_simulation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayman/robot_full_project_ws/install/robot_simulation', 'merge_install': False, 'path': '/home/ayman/robot_full_project_ws/src/robot_simulation', 'symlink_install': True, 'test_result_base': None}
+[0.789s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.790s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.790s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ayman/robot_full_project_ws/src/robot_common' with build type 'ament_python'
+[0.790s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_common', 'ament_prefix_path')
+[0.796s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.796s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/hook/ament_prefix_path.ps1'
+[0.798s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/hook/ament_prefix_path.dsv'
+[0.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/hook/ament_prefix_path.sh'
+[0.799s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.799s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.168s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ayman/robot_full_project_ws/src/robot_common'
+[1.168s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.169s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.626s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_common': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_common/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_common/build --no-deps symlink_data
+[2.152s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_common', 'pythonpath_develop')
+[2.153s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_common' returned '0': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_common/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_common/build --no-deps symlink_data
+[2.154s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/build/robot_common/share/robot_common/hook/pythonpath_develop.ps1'
+[2.156s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/build/robot_common/share/robot_common/hook/pythonpath_develop.dsv'
+[2.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/build/robot_common/share/robot_common/hook/pythonpath_develop.sh'
+[2.167s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common' for CMake module files
+[2.168s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common' for CMake config files
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common/lib'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common/bin'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common/lib/pkgconfig/robot_common.pc'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common/lib/python3.10/site-packages'
+[2.170s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_common', 'pythonpath')
+[2.171s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/hook/pythonpath.ps1'
+[2.171s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/hook/pythonpath.dsv'
+[2.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/hook/pythonpath.sh'
+[2.172s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_common/bin'
+[2.173s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_common)
+[2.173s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/package.ps1'
+[2.174s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/package.dsv'
+[2.175s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/package.sh'
+[2.176s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/package.bash'
+[2.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_common/share/robot_common/package.zsh'
+[2.179s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_common/share/colcon-core/packages/robot_common)
+[2.180s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayman/robot_full_project_ws/src/robot_description' with build type 'ament_cmake'
+[2.180s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayman/robot_full_project_ws/src/robot_description'
+[2.180s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.180s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.190s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/ayman/robot_full_project_ws/build/robot_description -- -j1 -l1
+[2.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/ayman/robot_full_project_ws/build/robot_description -- -j1 -l1
+[2.331s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/ayman/robot_full_project_ws/build/robot_description
+[2.375s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[2.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/ayman/robot_full_project_ws/build/robot_description
+[2.375s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description' for CMake module files
+[2.376s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description' for CMake config files
+[2.377s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[2.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[2.378s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[2.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/bin'
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/lib/python3.10/site-packages'
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/bin'
+[2.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.ps1'
+[2.380s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.dsv'
+[2.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.sh'
+[2.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.bash'
+[2.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.zsh'
+[2.381s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[2.382s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[2.382s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description' for CMake module files
+[2.382s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description' for CMake config files
+[2.383s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[2.383s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[2.383s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[2.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[2.384s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/bin'
+[2.384s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[2.384s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/lib/python3.10/site-packages'
+[2.385s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_description/bin'
+[2.385s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.ps1'
+[2.385s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.dsv'
+[2.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.sh'
+[2.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.bash'
+[2.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_description/share/robot_description/package.zsh'
+[2.387s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[2.388s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ayman/robot_full_project_ws/src/robot_fall_detection' with build type 'ament_python'
+[2.388s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_fall_detection', 'ament_prefix_path')
+[2.388s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/hook/ament_prefix_path.ps1'
+[2.389s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/hook/ament_prefix_path.dsv'
+[2.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/hook/ament_prefix_path.sh'
+[2.390s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.390s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.666s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ayman/robot_full_project_ws/src/robot_fall_detection'
+[2.667s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.667s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.025s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_fall_detection': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_fall_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_fall_detection/build --no-deps symlink_data
+[3.515s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_fall_detection', 'pythonpath_develop')
+[3.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/build/robot_fall_detection/share/robot_fall_detection/hook/pythonpath_develop.ps1'
+[3.515s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_fall_detection' returned '0': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_fall_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_fall_detection/build --no-deps symlink_data
+[3.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/build/robot_fall_detection/share/robot_fall_detection/hook/pythonpath_develop.dsv'
+[3.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/build/robot_fall_detection/share/robot_fall_detection/hook/pythonpath_develop.sh'
+[3.518s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection' for CMake module files
+[3.519s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection' for CMake config files
+[3.520s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib'
+[3.520s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection/bin'
+[3.520s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/pkgconfig/robot_fall_detection.pc'
+[3.520s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection/lib/python3.10/site-packages'
+[3.520s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_fall_detection', 'pythonpath')
+[3.520s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/hook/pythonpath.ps1'
+[3.521s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/hook/pythonpath.dsv'
+[3.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/hook/pythonpath.sh'
+[3.522s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_fall_detection/bin'
+[3.522s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_fall_detection)
+[3.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/package.ps1'
+[3.523s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/package.dsv'
+[3.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/package.sh'
+[3.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/package.bash'
+[3.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/robot_fall_detection/package.zsh'
+[3.524s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_fall_detection/share/colcon-core/packages/robot_fall_detection)
+[3.525s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ayman/robot_full_project_ws/src/robot_navigation' with build type 'ament_python'
+[3.525s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'ament_prefix_path')
+[3.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/hook/ament_prefix_path.ps1'
+[3.526s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/hook/ament_prefix_path.dsv'
+[3.527s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/hook/ament_prefix_path.sh'
+[3.527s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.527s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.806s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ayman/robot_full_project_ws/src/robot_navigation'
+[3.806s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.806s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_navigation': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_navigation/build --no-deps symlink_data
+[4.610s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'pythonpath_develop')
+[4.610s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/build/robot_navigation/share/robot_navigation/hook/pythonpath_develop.ps1'
+[4.611s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_navigation' returned '0': PYTHONPATH=/home/ayman/robot_full_project_ws/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayman/robot_full_project_ws/build/robot_navigation/build --no-deps symlink_data
+[4.612s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/build/robot_navigation/share/robot_navigation/hook/pythonpath_develop.dsv'
+[4.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/build/robot_navigation/share/robot_navigation/hook/pythonpath_develop.sh'
+[4.614s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation' for CMake module files
+[4.614s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation' for CMake config files
+[4.616s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation/lib'
+[4.616s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation/bin'
+[4.616s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation/lib/pkgconfig/robot_navigation.pc'
+[4.616s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation/lib/python3.10/site-packages'
+[4.616s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'pythonpath')
+[4.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/hook/pythonpath.ps1'
+[4.617s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/hook/pythonpath.dsv'
+[4.617s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/hook/pythonpath.sh'
+[4.618s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_navigation/bin'
+[4.618s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_navigation)
+[4.618s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/package.ps1'
+[4.618s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/package.dsv'
+[4.619s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/package.sh'
+[4.619s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/package.bash'
+[4.620s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_navigation/share/robot_navigation/package.zsh'
+[4.620s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_navigation/share/colcon-core/packages/robot_navigation)
+[4.621s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayman/robot_full_project_ws/src/robot_simulation' with build type 'ament_cmake'
+[4.621s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayman/robot_full_project_ws/src/robot_simulation'
+[4.621s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.621s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.634s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/ayman/robot_full_project_ws/build/robot_simulation -- -j1 -l1
+[4.727s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/ayman/robot_full_project_ws/build/robot_simulation -- -j1 -l1
+[4.730s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayman/robot_full_project_ws/build/robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/ayman/robot_full_project_ws/build/robot_simulation
+[4.758s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_simulation)
+[4.758s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayman/robot_full_project_ws/build/robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayman/robot_full_project_ws/install/robot_navigation:/home/ayman/robot_full_project_ws/install/robot_fall_detection:/home/ayman/robot_full_project_ws/install/robot_common:/home/ayman/ros2_lab1/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/ayman/robot_full_project_ws/build/robot_simulation
+[4.759s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation' for CMake module files
+[4.759s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation' for CMake config files
+[4.760s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_simulation', 'cmake_prefix_path')
+[4.760s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/hook/cmake_prefix_path.ps1'
+[4.761s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/hook/cmake_prefix_path.dsv'
+[4.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/hook/cmake_prefix_path.sh'
+[4.762s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/bin'
+[4.762s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/lib/pkgconfig/robot_simulation.pc'
+[4.762s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/lib/python3.10/site-packages'
+[4.762s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/bin'
+[4.762s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.ps1'
+[4.763s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.dsv'
+[4.763s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.sh'
+[4.764s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.bash'
+[4.764s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.zsh'
+[4.765s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_simulation/share/colcon-core/packages/robot_simulation)
+[4.765s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_simulation)
+[4.765s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation' for CMake module files
+[4.765s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation' for CMake config files
+[4.766s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_simulation', 'cmake_prefix_path')
+[4.766s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/hook/cmake_prefix_path.ps1'
+[4.766s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/hook/cmake_prefix_path.dsv'
+[4.766s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/hook/cmake_prefix_path.sh'
+[4.767s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/bin'
+[4.767s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/lib/pkgconfig/robot_simulation.pc'
+[4.767s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/lib/python3.10/site-packages'
+[4.767s] Level 1:colcon.colcon_core.environment:checking '/home/ayman/robot_full_project_ws/install/robot_simulation/bin'
+[4.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.ps1'
+[4.768s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.dsv'
+[4.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.sh'
+[4.769s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.bash'
+[4.769s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayman/robot_full_project_ws/install/robot_simulation/share/robot_simulation/package.zsh'
+[4.772s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayman/robot_full_project_ws/install/robot_simulation/share/colcon-core/packages/robot_simulation)
+[4.772s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.772s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.774s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.774s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.788s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.788s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.788s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.810s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.810s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayman/robot_full_project_ws/install/local_setup.ps1'
+[4.812s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ayman/robot_full_project_ws/install/_local_setup_util_ps1.py'
+[4.817s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayman/robot_full_project_ws/install/setup.ps1'
+[4.819s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayman/robot_full_project_ws/install/local_setup.sh'
+[4.821s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ayman/robot_full_project_ws/install/_local_setup_util_sh.py'
+[4.821s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayman/robot_full_project_ws/install/setup.sh'
+[4.825s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayman/robot_full_project_ws/install/local_setup.bash'
+[4.825s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayman/robot_full_project_ws/install/setup.bash'
+[4.827s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayman/robot_full_project_ws/install/local_setup.zsh'
+[4.829s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayman/robot_full_project_ws/install/setup.zsh'
